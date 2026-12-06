@@ -1,6 +1,6 @@
 ---
 published: false
-title: 第7周复盘（2月10日-2月16日）
+title: 第7周复盘（2月9日-2月15日）
 date: 2026-02-16 00:00:00
 tags:
   - 周复盘
@@ -8,7 +8,7 @@ cover: /img/riji.png
 abbrlink: week7review2026
 ---
 
-# 第7周复盘（2月10日 ~ 2月16日）
+# 第7周复盘（2月9日 ~ 2月15日）
 
 ## 本周概览
 
